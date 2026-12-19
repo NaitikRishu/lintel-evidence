@@ -1,0 +1,90 @@
+{
+  "claim_scope": "local scripted Vikunja 2.8.0 SQLite trial; client-visible intervals",
+  "cleanup": {
+    "active_rows": 0,
+    "task_id_sha256": "8c1f1046219ddd216a023f792356ddf127fce372a72ec9b4cdac989ee5b0b455"
+  },
+  "database_field_hashes": {
+    "description_sha256": "cb8293e2afefcb7cd72153f7a8ac0e78e003e56f192b9807ffda534cd456b650",
+    "id_sha256": "8c1f1046219ddd216a023f792356ddf127fce372a72ec9b4cdac989ee5b0b455",
+    "title_sha256": "590bc3fe300e7580eac7e5366163b8da224430736397d74bbf8deb13321e5189"
+  },
+  "events": [
+    {
+      "kind": "invoke",
+      "monotonic_ns": 11693750,
+      "step": "read_a"
+    },
+    {
+      "field_hashes": {
+        "description_sha256": "590bc3fe300e7580eac7e5366163b8da224430736397d74bbf8deb13321e5189",
+        "id_sha256": "8c1f1046219ddd216a023f792356ddf127fce372a72ec9b4cdac989ee5b0b455",
+        "title_sha256": "590bc3fe300e7580eac7e5366163b8da224430736397d74bbf8deb13321e5189"
+      },
+      "kind": "ok",
+      "monotonic_ns": 17736125,
+      "status": 200,
+      "step": "read_a"
+    },
+    {
+      "kind": "invoke",
+      "monotonic_ns": 18566459,
+      "step": "read_b"
+    },
+    {
+      "field_hashes": {
+        "description_sha256": "590bc3fe300e7580eac7e5366163b8da224430736397d74bbf8deb13321e5189",
+        "id_sha256": "8c1f1046219ddd216a023f792356ddf127fce372a72ec9b4cdac989ee5b0b455",
+        "title_sha256": "590bc3fe300e7580eac7e5366163b8da224430736397d74bbf8deb13321e5189"
+      },
+      "kind": "ok",
+      "monotonic_ns": 22804667,
+      "status": 200,
+      "step": "read_b"
+    },
+    {
+      "kind": "invoke",
+      "monotonic_ns": 23497000,
+      "step": "patch_a"
+    },
+    {
+      "kind": "invoke",
+      "monotonic_ns": 28815042,
+      "step": "patch_b"
+    },
+    {
+      "kind": "ok",
+      "monotonic_ns": 32238500,
+      "status": 200,
+      "step": "patch_a"
+    },
+    {
+      "kind": "ok",
+      "monotonic_ns": 36774334,
+      "status": 200,
+      "step": "patch_b"
+    },
+    {
+      "kind": "invoke",
+      "monotonic_ns": 37454667,
+      "step": "final_read"
+    },
+    {
+      "field_hashes": {
+        "description_sha256": "cb8293e2afefcb7cd72153f7a8ac0e78e003e56f192b9807ffda534cd456b650",
+        "id_sha256": "8c1f1046219ddd216a023f792356ddf127fce372a72ec9b4cdac989ee5b0b455",
+        "title_sha256": "590bc3fe300e7580eac7e5366163b8da224430736397d74bbf8deb13321e5189"
+      },
+      "kind": "ok",
+      "monotonic_ns": 41035084,
+      "status": 200,
+      "step": "final_read"
+    }
+  ],
+  "marker": "lintel-e4-m1sixv1e4c-18",
+  "schema_version": "1",
+  "source": {
+    "history_sha256": "b06f7288c23e44de7e1a34101126689697c5dd7ec86e075ae9df5a2e046a9d7c",
+    "truth_sha256": "bf4b639bc771444d9b6e9414637778e98ea6eb614c8c31a004094c230c136edd"
+  }
+}
